@@ -1,12 +1,17 @@
 {
-  // Static-assets-only Worker: the whole site is the Vite build output,
-  // no Worker script. With this config present, `wrangler deploy` skips its
-  // interactive Vite-project wizard and just uploads ./dist.
+  // Static-assets Worker with a thin edge script (worker.ts): everything is
+  // the Vite build output in ./dist; the script only collapses http:// into
+  // a 301 to https:// and otherwise hands off to the assets binding.
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "cv",
+  "main": "worker.ts",
   "compatibility_date": "2026-10-23",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    // Every request goes through worker.ts first (the http→https redirect
+    // must fire even when a matching asset exists).
+    "run_worker_first": true,
     // One-page app: unknown paths serve index.html (404s never happen).
     "not_found_handling": "single-page-application"
   }

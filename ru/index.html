@@ -9,8 +9,8 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-    <title>Мишота Владислав Геннадьевич — Fullstack Node.js Developer · CV</title>
-    <meta name="description" content="Мишота Владислав Геннадьевич (Mishota Uladzislau Henadzevich) — JavaScript Fullstack-разработчик. Интерактивное CV: Node.js, TypeScript, SQL, Vue.js, Playable Ads. Активно ищу работу · Telegram: @vishota" />
+    <title>Мишота Владислав Геннадьевич — Fullstack-разработчик · CV</title>
+    <meta name="description" content="Мишота Владислав Геннадьевич — fullstack-разработчик (Node.js, TypeScript). CV-терминал: навыки, опыт, контакты. Ищу работу." />
     <meta name="author" content="Мишота Владислав (Vishota)" />
     <meta name="keywords" content="Мишота Владислав Геннадьевич, Мишота Владислав, Mishota Uladzislau, VISHOTA, CV, Fullstack-разработчик, Node.js, TypeScript, JavaScript" />
     <meta name="robots" content="index, follow" />
@@ -81,6 +81,16 @@
           Сейчас активно ищу работу · Telegram: <a href="https://t.me/vishota">@vishota</a>.
         </p>
         <p>Если вам не нравится этот интерфейс, посмотрите <a href="../cv.pdf">PDF-версию</a>.</p>
+        <!-- Якоря на разделы дают краулерам настоящую внутреннюю перелинковку. -->
+        <nav aria-label="Разделы CV">
+          <a href="#ru-main">Главная</a> ·
+          <a href="#ru-skills">Навыки</a> ·
+          <a href="#ru-experience">Опыт</a> ·
+          <a href="#ru-help">Помощь</a> ·
+          <a href="#ru-contact">Контакты</a> ·
+          <a href="../cv.pdf">PDF CV</a> ·
+          <a href="../" hreflang="en" rel="alternate">In English</a>
+        </nav>
       </header>
 
       <section aria-labelledby="ru-main">
@@ -96,7 +106,9 @@
         </ul>
         <p>Уровень английского — C1.</p>
         <p>Фокусируюсь на высокопроизводительных веб-приложениях, масштабируемых Node.js-микросервисах и интерактивной графике (Cocos, Pixi.js, Three.js).</p>
+        <p>Из пет-проектов — этот самый сайт: CV в стиле терминала, написанное на TypeScript и Vite и развёрнутое как статика.</p>
         <p>БГУИР 2021 - 2025, «Инженерно-психологическое обеспечение информационных технологий», средний балл 9.41/10.</p>
+        <p>Готов выйти на полную ставку прямо сейчас — военную службу завершил в сентябре 2026 года.</p>
         <p>Я на связи! Telegram: <a href="https://t.me/vishota">@vishota</a>.</p>
       </section>
 
@@ -120,7 +132,7 @@
       <section aria-labelledby="ru-experience">
         <h2 id="ru-experience">Опыт</h2>
         <h3>MRAID Development (mraid.io) — фев 2024 - сен 2025</h3>
-        <p>Работал с Playable Ads с использованием Cocos Creator, Pixi.js, Three.js и прочих инструментов.</p>
+        <p>Работал с Playable Ads с использованием Cocos Creator, Pixi.js, Three.js и прочих инструментов. Playable Ads — интерактивные HTML5-креативы, показываемые внутри мобильных игр.</p>
         <p>Оптимизировал работу Dashboard-сервиса, добавлял новые фичи по запросу (трекинг, билды для определённых сетей).</p>
         <p>Исправлял баги, оптимизировал Legacy-код.</p>
         <h3>Карьерный трек</h3>
@@ -157,6 +169,7 @@
 
       <section aria-labelledby="ru-contact">
         <h2 id="ru-contact">Контакты</h2>
+        <p>Быстрее всего отвечаю в Telegram; почта тоже работает.</p>
         <ul>
           <li>Telegram (предпочитаемый способ связи) — <a href="https://t.me/vishota">@vishota</a></li>
           <li>Телефон — +375 (25) 507-70-70</li>
@@ -172,10 +185,9 @@
       </p>
     </div>
 
-    <main id="app">
-      <!-- Реальный текст для краулеров и скринридеров; визуально управление берёт терминал. -->
-      <h1 class="visually-hidden">Мишота Владислав — Fullstack Node.js Developer</h1>
-    </main>
+    <!-- Здесь монтируется терминал. Единственный H1 страницы — в статическом
+         CV выше, чтобы краулеры видели ровно один H1 на страницу. -->
+    <main id="app"></main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

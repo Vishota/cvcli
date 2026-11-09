@@ -9,8 +9,8 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 
-    <title>Mishota Uladzislau (VISHOTA) — Fullstack Node.js Developer · CV</title>
-    <meta name="description" content="Mishota Uladzislau — JavaScript Fullstack developer. Interactive terminal-styled CV: skills, experience (Playable Ads, Cocos Creator, Pixi.js, Three.js), education, contacts. Currently looking for a job · Telegram: @vishota" />
+    <title>Mishota Uladzislau — Fullstack Node.js Developer · CV</title>
+    <meta name="description" content="Mishota Uladzislau — fullstack Node.js developer. Terminal-styled CV: skills, Playable Ads experience, contacts. Open to work." />
     <meta name="author" content="Mishota Uladzislau (Vishota)" />
     <meta name="keywords" content="Mishota Uladzislau Henadzevich, Mishota Uladzislau, VISHOTA, CV, Fullstack developer, Node.js, TypeScript, JavaScript" />
     <meta name="robots" content="index, follow" />
@@ -80,6 +80,16 @@
           I am currently actively looking for a job.
         </p>
         <p>If you do not appreciate this interface, you should see the <a href="cv.pdf">PDF version</a>.</p>
+        <!-- Section links give crawlers a real internal link structure. -->
+        <nav aria-label="CV sections">
+          <a href="#static-main">Main</a> ·
+          <a href="#static-skills">Skills</a> ·
+          <a href="#static-experience">Experience</a> ·
+          <a href="#static-help">Help</a> ·
+          <a href="#static-contact">Contact</a> ·
+          <a href="cv.pdf">PDF CV</a> ·
+          <a href="ru/" hreflang="ru" rel="alternate">По-русски</a>
+        </nav>
       </header>
 
       <section aria-labelledby="static-main">
@@ -94,7 +104,9 @@
         </ul>
         <p>C1 English level.</p>
         <p>I focus on building high-performance web applications, scalable Node.js microservices and interactive graphics (Cocos, Pixi.js, Three.js).</p>
+        <p>My pet projects include this very site: a terminal-style CV written from scratch in TypeScript and Vite and deployed as static assets.</p>
         <p>BSUIR 2021 - 2025, "Engineering and psychological support of information technologies", GPA 9.41/10.</p>
+        <p>Available for full-time roles right now — military service completed in September 2026.</p>
         <p>Feel free to contact! Telegram: <a href="https://t.me/vishota">@vishota</a>.</p>
       </section>
 
@@ -118,7 +130,7 @@
       <section aria-labelledby="static-experience">
         <h2 id="static-experience">Experience</h2>
         <h3>MRAID Development (mraid.io) — Feb 2024 - Sep 2025</h3>
-        <p>Worked on Playable Ads with Cocos Creator, Pixi.js, Three.js and other tools.</p>
+        <p>Worked on Playable Ads with Cocos Creator, Pixi.js, Three.js and other tools. Playable Ads are interactive HTML5 ad creatives shown inside mobile games.</p>
         <p>Optimized the Dashboard service and added new features on request (tracking, builds for specific networks).</p>
         <p>Fixed bugs and optimized legacy code.</p>
         <h3>Career track</h3>
@@ -155,6 +167,7 @@
 
       <section aria-labelledby="static-contact">
         <h2 id="static-contact">Contact</h2>
+        <p>The fastest way to reach me is Telegram; email works too.</p>
         <ul>
           <li>Telegram (preferred) — <a href="https://t.me/vishota">@vishota</a></li>
           <li>Phone — +375 (25) 507-70-70</li>
@@ -170,10 +183,9 @@
       </p>
     </div>
 
-    <main id="app">
-      <!-- Real text for crawlers and screen readers; the terminal takes over visually. -->
-      <h1 class="visually-hidden">Mishota Uladzislau — Fullstack Node.js Developer</h1>
-    </main>
+    <!-- The terminal mounts here. The single H1 lives in the static CV above,
+         so crawlers (and this SEO report) see exactly one per page. -->
+    <main id="app"></main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

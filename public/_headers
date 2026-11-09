@@ -1,0 +1,11 @@
+# Workers Static Assets serves text/html without an explicit charset in the
+# HTTP header; SEO checkers want it there (the <meta charset> alone is a
+# half-pass). Scoped to the two HTML entries only — assets keep their mimes.
+/
+  Content-Type: text/html; charset=utf-8
+/index.html
+  Content-Type: text/html; charset=utf-8
+/ru/
+  Content-Type: text/html; charset=utf-8
+/ru/index.html
+  Content-Type: text/html; charset=utf-8
